@@ -23,7 +23,7 @@ runs the collector itself.
 | Anthropic | anthropic.com/news and /engineering, Releasebot (all Anthropic release notes), Claude Code GitHub releases, Google News |
 | AWS | AWS News Blog, AWS ML Blog, AWS What's New (AI keywords only), Google News |
 | Microsoft | Microsoft Foundry blog, Microsoft Source (AI only), GitHub Blog and Changelog (Copilot/AI only), Microsoft Developer YouTube, Google News |
-| Dev & architecture | Hugging Face blog (incl. partner posts), LangChain, Latent Space, Perplexity blog, AI Engineer YouTube, evergreen AI Engineer talk picks |
+| Dev & architecture | Hugging Face blog (incl. partner posts), LangChain, Latent Space, Perplexity blog, AI Engineer YouTube, evergreen AI Engineer talk picks, Google News (coding agents) |
 | Other AI news | The Neuron, Google AI and Developers blogs, OpenAI, Mistral, Thinking Machines, Google News |
 
 The list lives in [`digest/sources.py`](digest/sources.py). Add a feed with

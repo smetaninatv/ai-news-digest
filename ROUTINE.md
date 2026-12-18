@@ -35,9 +35,9 @@ YESTERDAY (Europe/London), plus anything from the day before that is still new.
      upload from the list, or one of the "Evergreen talk picks".
    - If AWS or Microsoft has nothing worth sending, keep the heading with the
      line "No notable AI updates yesterday." Skip other empty sections.
-5. Only if a section is empty because a source in "Sources that failed" is
-   down, you may WebFetch that one source's page (at most 3 fetches in total).
-   Do not run general web searches.
+5. For a source listed under "Sources that failed" you may WebFetch its page
+   once to look for yesterday's posts (at most 3 fetches in total). Do not run
+   general web searches.
 6. If there is nothing new at all, do NOT send an email.
 7. Send the email with the Gmail connector to `<OWNER_EMAIL>` (the owner's own
    address) and to no one else. Subject:

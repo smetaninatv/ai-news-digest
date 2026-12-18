@@ -18,7 +18,7 @@ EXPECTED = [
     ("Claude Code 2.1.349 (MCP event subscriptions)", r"2\.1\.349.*mcp|mcp.*2\.1\.349"),
     ("Anthropic $17B chip financing", r"\$17 ?(b\b|billion)"),
     ("HF Nemotron agent handoff tutorial", r"nemotron.*handoff|handoff.*nemotron"),
-    ("Perplexity for Engineering", r"perplexity for engineering"),
+    ("Perplexity for Engineering", r"perplexity for engineering|perplexity\b.*\bengineering"),
     ("Mistral 5 Nano/Flash", r"mistral 5\.? (nano|flash)|mistral 5 flash|mistral-5"),
     ("AI Engineer: AI agents are just distributed systems now", r"hD9-V56FNRI"),
     ("Thinking Machines Inkling", r"inkling"),

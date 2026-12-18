@@ -85,6 +85,8 @@ SOURCES = [
          url="https://www.latent.space/feed"),
     dict(name="Perplexity Blog", section=DEV, kind="perplexity",
          url="https://www.perplexity.ai/hub/blog"),
+    dict(name="Google News: dev tools", section=DEV, kind="feed", max_items=8,
+         url=gnews("\"coding agent\" OR \"AI coding\" OR Perplexity OR Cursor OR LangChain")),
     dict(name="AI Engineer (YouTube)", section=DEV, kind="feed", video=True,
          url=youtube("UCLKPca3kwwd-B59HNr-_lvA")),
     dict(name="AI Engineer talk catalog", section=DEV, kind="aie_catalog",
