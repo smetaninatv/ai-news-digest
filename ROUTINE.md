@@ -45,7 +45,11 @@ YESTERDAY (Europe/London), plus anything from the day before that is still new.
 5. For a source listed under "Sources that failed" you may WebFetch its page
    once to look for yesterday's posts (at most 3 fetches in total). Do not run
    general web searches.
-6. If there is nothing new at all, do NOT send an email.
+6. Before sending, count the real items you chose: news items and videos,
+   not "No notable AI updates yesterday." lines. If the count is 0 (the file
+   has no candidates, every source failed, or nothing passes the rules
+   above), do NOT send an email, do not create a draft, and do not send a
+   "no news" or error notice. End the run with a one-line note saying why.
 7. Send the email with the Gmail connector to `<OWNER_EMAIL>` (the owner's own
    address) and to no one else. Subject:
    "AI digest for <Weekday D Mon>: <2-3 headline topics>". HTML or clean plain
