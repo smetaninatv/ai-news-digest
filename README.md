@@ -12,8 +12,8 @@ browsing three dozen sites, picks the best items and writes the email.
 The full page, with the daily timeline and the rules the system keeps, is
 [`docs/architecture.html`](docs/architecture.html) (open it in a browser).
 
-Both run without your laptop. If the Action has not run, the scheduled task
-runs the collector itself.
+The Action and the scheduled task both run without your laptop. If the Action
+has not run, the scheduled task runs the collector itself.
 
 ## Sections and sources
 
