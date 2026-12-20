@@ -8,7 +8,7 @@ digest already covered. Claude then reads one compact Markdown list instead of
 browsing two dozen sites, picks the best items and writes the email.
 
 ```
-GitHub Action (06:17 UTC)                     Cloud scheduled task (09:46 London)
+GitHub Action (01:07 UTC)                     Cloud scheduled task (09:46 London)
 python -m digest.collect --update-state  -->  reads data/<yesterday>.md
 commits data/<day>.md|json, state/seen.json   writes + sends the email (Gmail)
 ```
@@ -20,10 +20,10 @@ runs the collector itself.
 
 | Section | Sources |
 |---|---|
-| Anthropic | anthropic.com/news and /engineering, Releasebot (all Anthropic release notes), Claude Code GitHub releases, Google News |
+| Anthropic | anthropic.com/news and /engineering, Releasebot (all Anthropic release notes), Claude Code GitHub releases, new repos in the anthropics GitHub org, Anthropic YouTube, Google News |
 | AWS | AWS News Blog, AWS ML Blog, AWS What's New (AI keywords only), Google News |
 | Microsoft | Microsoft Foundry blog, Microsoft Source (AI only), GitHub Blog and Changelog (Copilot/AI only), Microsoft Developer YouTube, Google News |
-| Dev & architecture | Hugging Face blog (incl. partner posts), LangChain, Latent Space, Perplexity blog, AI Engineer YouTube, evergreen AI Engineer talk picks, Google News (coding agents) |
+| Dev & architecture | Hugging Face blog (incl. partner posts), LangChain, Latent Space, Perplexity blog, Hamel Husain (evals), YouTube (AI Engineer, Nate Herk, IndyDevDan, Cole Medin, AI Jason, LangChain), evergreen AI Engineer talk picks, Google News (coding agents, evals) |
 | Other AI news | The Neuron, Google AI and Developers blogs, OpenAI, Mistral, Thinking Machines, Google News |
 
 The list lives in [`digest/sources.py`](digest/sources.py). Add a feed with

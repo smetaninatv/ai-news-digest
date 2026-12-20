@@ -31,8 +31,15 @@ YESTERDAY (Europe/London), plus anything from the day before that is still new.
      and one link. Prefer the primary source (vendor blog, release notes,
      paper) over a news.google.com link; use a Google News link only when no
      better source is listed.
-   - In "Dev & architecture" include up to 1-2 YouTube videos marked 🎥: a new
-     upload from the list, or one of the "Evergreen talk picks".
+   - The owner is a developer/architect: favour hands-on material the owner can
+     use (evals, new Anthropic open-source repos and tools, Claude Code and
+     agent how-tos, architecture write-ups) over business and funding news.
+     An item from "Anthropic GitHub (new repos)" is a launch: always include
+     it, described from the repo name and any coverage of it in the file.
+   - In "Dev & architecture" include 2-3 YouTube videos marked 🎥, chosen for
+     practical value (walkthroughs, demos, talks): new uploads from the list,
+     or one of the "Evergreen talk picks". Anthropic's own videos go in the
+     "Anthropic" section.
    - If AWS or Microsoft has nothing worth sending, keep the heading with the
      line "No notable AI updates yesterday." Skip other empty sections.
 5. For a source listed under "Sources that failed" you may WebFetch its page

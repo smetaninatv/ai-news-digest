@@ -279,3 +279,19 @@ def parse_aie_catalog(text):
             "summary": "",
         })
     return items
+
+
+def parse_github_repos(text):
+    """api.github.com/orgs/<org>/repos JSON -> one item per new public repo (forks skipped)."""
+    items = []
+    for r in json.loads(text):
+        if r.get("fork") or r.get("private"):
+            continue
+        desc = clean_text(r.get("description") or "")
+        items.append({
+            "title": "New open-source repo: %s" % r.get("full_name", r.get("name", "")),
+            "url": r.get("html_url", ""),
+            "published": parse_date(r.get("created_at")),
+            "summary": desc,
+        })
+    return items

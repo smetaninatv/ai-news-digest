@@ -54,6 +54,13 @@ class SelectTests(unittest.TestCase):
         out = collect.select({}, items, self.start, self.end, seen)
         self.assertEqual([i["title"] for i in out], ["fresh news"])
 
+    def test_youtube_shorts_are_dropped_from_video_sources(self):
+        when = datetime(2026, 12, 18, 9, tzinfo=timezone.utc)
+        items = [item("short", when, "https://www.youtube.com/shorts/K18gbE4VI6Q"),
+                 item("video", when, "https://www.youtube.com/watch?v=9WxDKVf3DWY")]
+        out = collect.select({"video": True}, items, self.start, self.end, {})
+        self.assertEqual([i["title"] for i in out], ["video"])
+
     def test_cap_is_per_day_and_keeps_feed_order(self):
         d17 = datetime(2026, 12, 17, 9, tzinfo=timezone.utc)
         d18 = datetime(2026, 12, 18, 9, tzinfo=timezone.utc)

@@ -71,6 +71,8 @@ def parse_source(src, text):
         return parsers.parse_perplexity(text)
     if kind == "aie_catalog":
         return parsers.parse_aie_catalog(text)
+    if kind == "github_repos":
+        return parsers.parse_github_repos(text)
     raise ValueError("unknown kind " + kind)
 
 
@@ -127,6 +129,8 @@ def select(src, items, start, end, seen):
             continue
         if not matches_keywords(it, src.get("keywords")):
             continue
+        if src.get("video") and "/shorts/" in it["url"]:
+            continue  # Shorts are teasers, not something to watch and learn from
         if norm_url(it["url"]) in seen or norm_title(it["title"]) in seen:
             continue
         out.append(it)

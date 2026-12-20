@@ -49,6 +49,11 @@ SOURCES = [
          url="https://releasebot.io/updates/anthropic"),
     dict(name="Claude Code releases", section=ANTHROPIC, kind="feed", title_prefix="Claude Code ",
          url="https://github.com/anthropics/claude-code/releases.atom"),
+    # New open-source projects (e.g. Rattle/AnTT) are announced as repos, not blog posts.
+    dict(name="Anthropic GitHub (new repos)", section=ANTHROPIC, kind="github_repos",
+         url="https://api.github.com/orgs/anthropics/repos?sort=created&direction=desc&per_page=30"),
+    dict(name="Anthropic (YouTube)", section=ANTHROPIC, kind="feed", video=True,
+         url=youtube("UCrDwWp7EBBv4NwvScIpBDOA")),
     dict(name="Google News: Anthropic", section=ANTHROPIC, kind="feed", max_items=12,
          url=gnews("Anthropic OR \"Claude AI\" OR \"Claude Code\"")),
 
@@ -85,10 +90,25 @@ SOURCES = [
          url="https://www.latent.space/feed"),
     dict(name="Perplexity Blog", section=DEV, kind="perplexity",
          url="https://www.perplexity.ai/hub/blog"),
+    dict(name="Hamel Husain (evals)", section=DEV, kind="feed",
+         url="https://hamel.dev/index.xml"),
+    # Bare "Perplexity"/"Cursor" matched game guides; keep every term AI-specific.
     dict(name="Google News: dev tools", section=DEV, kind="feed", max_items=8,
-         url=gnews("\"coding agent\" OR \"AI coding\" OR Perplexity OR Cursor OR LangChain")),
+         url=gnews("\"coding agent\" OR \"AI coding\" OR \"LLM evals\" OR \"AI evals\" "
+                   "OR \"Cursor AI\" OR LangChain OR \"Perplexity AI\"")),
     dict(name="AI Engineer (YouTube)", section=DEV, kind="feed", video=True,
          url=youtube("UCLKPca3kwwd-B59HNr-_lvA")),
+    # Hands-on creator channels (Claude Code, agents, evals walkthroughs).
+    dict(name="Nate Herk (YouTube)", section=DEV, kind="feed", video=True,
+         url=youtube("UC2ojq-nuP8ceeHqiroeKhBA")),
+    dict(name="IndyDevDan (YouTube)", section=DEV, kind="feed", video=True,
+         url=youtube("UC_x36zCEGilGpB1m-V4gmjg")),
+    dict(name="Cole Medin (YouTube)", section=DEV, kind="feed", video=True,
+         url=youtube("UCMwVTLZIRRUyyVrkjDpn4pA")),
+    dict(name="AI Jason (YouTube)", section=DEV, kind="feed", video=True,
+         url=youtube("UCrXSVX9a1mj8l0CMLwKgMVw")),
+    dict(name="LangChain (YouTube)", section=DEV, kind="feed", video=True,
+         url=youtube("UCC-lyoTfSrcJzA1ab3APAgw")),
     dict(name="AI Engineer talk catalog", section=DEV, kind="aie_catalog",
          url="https://ai.engineer/sitemap.xml"),
 

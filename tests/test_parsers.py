@@ -146,6 +146,21 @@ class OtherParserTests(unittest.TestCase):
         self.assertEqual(items[0]["url"], "https://www.youtube.com/watch?v=hD9-V56FNRI")
         self.assertEqual(items[0]["slug"], "ai-agents-are-just-distributed-systems-now")
 
+    def test_github_repos(self):
+        text = ('[{"name":"rattle","full_name":"anthropics/rattle","html_url":"https://github.com/anthropics/rattle",'
+                '"description":null,"fork":false,"private":false,"created_at":"2026-12-17T15:10:54Z"},'
+                '{"name":"via-align","full_name":"anthropics/via-align","html_url":"https://github.com/anthropics/via-align",'
+                '"description":"Fast search &amp; alignment of protein structures.","fork":false,"created_at":"2026-12-14T20:02:35Z"},'
+                '{"name":"x","full_name":"anthropics/x","html_url":"https://github.com/anthropics/x",'
+                '"description":"a fork","fork":true,"created_at":"2026-12-17T10:00:00Z"}]')
+        items = parsers.parse_github_repos(text)
+        self.assertEqual([i["url"] for i in items],
+                         ["https://github.com/anthropics/rattle", "https://github.com/anthropics/via-align"])
+        self.assertEqual(items[0]["title"], "New open-source repo: anthropics/rattle")
+        self.assertEqual(items[0]["summary"], "")
+        self.assertEqual(items[0]["published"].hour, 15)
+        self.assertEqual(items[1]["summary"], "Fast search & alignment of protein structures.")
+
 
 if __name__ == "__main__":
     unittest.main()

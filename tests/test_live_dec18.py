@@ -23,6 +23,7 @@ EXPECTED = [
     ("AI Engineer: AI agents are just distributed systems now", r"hD9-V56FNRI"),
     ("Thinking Machines Inkling", r"inkling"),
     ("Google EmbeddingGemma for Biomedicine", r"embeddinggemma for biomedicine|embeddinggemma-biomed"),
+    ("Anthropic Rattle repo (Rattle/AnTT)", r"github\.com/anthropics/rattle"),
 ]
 
 
