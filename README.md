@@ -5,13 +5,12 @@ A daily AI news digest email, built to use as few tokens as possible.
 Scripts fetch the sources (RSS/Atom feeds, a few news index pages, Google News
 searches), keep only items from the digest day and drop anything an earlier
 digest already covered. Claude then reads one compact Markdown list instead of
-browsing two dozen sites, picks the best items and writes the email.
+browsing three dozen sites, picks the best items and writes the email.
 
-```
-GitHub Action (01:07 UTC)                     Cloud scheduled task (09:46 London)
-python -m digest.collect --update-state  -->  reads data/<yesterday>.md
-commits data/<day>.md|json, state/seen.json   writes + sends the email (Gmail)
-```
+![Architecture: public sources feed a GitHub Action that fetches, parses, filters, dedupes and commits data/D.md; a Claude scheduled task pulls it at 09:46, chooses items and sends the email through Gmail only if there is at least one item](docs/architecture.png)
+
+The full page, with the daily timeline and the rules the system keeps, is
+[`docs/architecture.html`](docs/architecture.html) (open it in a browser).
 
 Both run without your laptop. If the Action has not run, the scheduled task
 runs the collector itself.

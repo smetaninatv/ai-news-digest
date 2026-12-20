@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI digest architecture</title>
+<meta name="claude:search" content="Architecture diagram of a daily AI news digest: a GitHub Action collects candidate items from public feeds into a repository, and a cloud scheduled task turns them into one email through Gmail. Shows the pipeline stages, the daily timing and the rules the system keeps. A system design or data-flow diagram on a white page with one yellow decision point.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#101418);--ink:light-dark(#101418,#eef0f2);--slate:light-dark(#5b6470,#9aa3ad);--zone:light-dark(#f3f4f6,#181e24);--card:light-dark(#ffffff,#101418);--line:light-dark(#c9ced4,#38414b);--y:#ffd84a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+h1{font-size:clamp(32px,4.4vw,48px);line-height:1.05;font-weight:800;margin:0 0 14px;max-width:22ch}
+h2{font-size:22px;line-height:1.2;margin:0 0 18px;font-weight:800}
+h3{font-size:17px;margin:0 0 6px;font-weight:700}
+p{margin:0;max-width:68ch}
+.lede{color:var(--slate);font-size:17px}
+.scroll{overflow-x:auto}
+figure{margin:28px 0 0}
+svg.dia{display:block;width:100%;min-width:900px;height:auto;color:var(--ink);font-family:Manrope,system-ui,sans-serif}
+figcaption{color:var(--slate);font-size:14px;margin-top:12px;max-width:80ch}
+.zone{fill:var(--zone);stroke:none}
+.box{fill:var(--card);stroke:var(--line);stroke-width:1.2}
+.t{font-size:14px;font-weight:700;fill:var(--ink)}
+.s{font-size:12px;fill:var(--slate)}
+.h{font-size:16px;font-weight:800;fill:var(--ink)}
+.ln{fill:none;stroke:var(--ink);stroke-width:1.5}
+.lbl{font-size:12px;font-weight:700;fill:var(--ink)}
+.gate{fill:var(--y);stroke:#101418;stroke-width:1.2}
+.gt{font-size:14px;font-weight:800;fill:#101418}
+.alt{background:var(--zone)}
+.tl{position:relative;height:56px;border-radius:6px;background:var(--card);border:1px solid var(--line);margin-top:8px}
+.tl .seg{position:absolute;top:0;bottom:0;background:light-dark(#e4e7eb,#232a32)}
+.tl .m{position:absolute;top:-6px;bottom:-6px;width:3px;background:var(--ink)}
+.tl .m.k{background:#101418;box-shadow:0 0 0 3px var(--y)}
+.ticks{display:flex;justify-content:space-between;color:var(--slate);font-size:13px;margin-top:6px}
+.ev{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:22px}
+.ev b{display:block;font-size:28px;line-height:1.1;font-weight:800}
+.ev span{color:var(--slate);font-size:15px}
+.rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:28px 36px}
+.rules p{color:var(--slate);font-size:15px}
+.rules .key h3{display:inline;background:var(--y);color:#101418;padding:1px 6px}
+@media(max-width:640px){.ev{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<section class="band">
+<div class="wrap">
+<h1>From 37 public sources to one email a day</h1>
+<p class="lede">A GitHub Action collects and filters candidate items overnight and commits them to the repository. At 09:46 a Claude scheduled task in the cloud picks the best items and sends them through Gmail. If nothing is worth sending, no email goes out.</p>
+
+<figure>
+<div class="scroll">
+<svg class="dia" viewBox="0 60 1410 540" role="img" aria-label="Public sources feed a GitHub Action that fetches, parses, filters, dedupes and commits candidates to the repository; a Claude scheduled task pulls them, chooses items, and only if there is at least one item sends the email through Gmail to the owner's inbox.">
+<defs>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="currentColor"/></marker>
+</defs>
+
+<!-- zones -->
+<rect class="zone" x="12" y="70" width="244" height="520" rx="10"/>
+<rect class="zone" x="300" y="70" width="270" height="520" rx="10"/>
+<rect class="zone" x="626" y="70" width="200" height="520" rx="10"/>
+<rect class="zone" x="882" y="70" width="280" height="520" rx="10"/>
+<rect class="zone" x="1196" y="70" width="202" height="520" rx="10"/>
+
+<text class="h" x="30" y="100">Public sources</text><text class="s" x="30" y="120">37 feeds, pages and APIs</text>
+<text class="h" x="318" y="100">GitHub Action · collect</text><text class="s" x="318" y="120">01:07 UTC, backup 04:07</text>
+<text class="h" x="644" y="100">Repository · main</text><text class="s" x="644" y="120">shared state</text>
+<text class="h" x="900" y="100">Claude scheduled task</text><text class="s" x="900" y="120">daily 09:46 Europe/London</text>
+<text class="h" x="1214" y="100">Delivery</text><text class="s" x="1214" y="120">Gmail connector</text>
+
+<!-- sources -->
+<g id="src"></g>
+
+<!-- bus into collector -->
+<path class="ln" d="M244 177H272M244 259H272M244 341H272M244 423H272M244 505H272M272 169V505"/>
+<path class="ln" d="M272 169H318" marker-end="url(#ar)"/>
+<text class="lbl" x="288" y="340" transform="rotate(-90 288 340)" text-anchor="middle">HTTP fetch</text>
+
+<!-- collector steps -->
+<g id="col"></g>
+
+<!-- repo files -->
+<g id="repo"></g>
+
+<!-- collector to repo -->
+<path class="ln" d="M550 409H646" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text class="lbl" x="598" y="400" text-anchor="middle">read · add</text>
+<path class="ln" d="M550 489H646" marker-end="url(#ar)"/>
+<text class="lbl" x="598" y="480" text-anchor="middle">commit</text>
+
+<!-- repo to task -->
+<path class="ln" d="M800 489H854V169H900" marker-end="url(#ar)"/>
+<text class="lbl" x="846" y="330" transform="rotate(-90 846 330)" text-anchor="middle">git pull</text>
+
+<!-- task steps -->
+<g id="task"></g>
+<path class="ln" d="M1022 198V218" marker-end="url(#ar)"/>
+<path class="ln" d="M1022 278V298" marker-end="url(#ar)"/>
+<path class="ln" d="M1022 358V383" marker-end="url(#ar)"/>
+<polygon class="gate" points="1022,385 1097,420 1022,455 947,420"/>
+<text class="gt" x="1022" y="425" text-anchor="middle">Any items?</text>
+<path class="ln" d="M1022 455V498" marker-end="url(#ar)"/>
+<text class="lbl" x="1032" y="482">no</text>
+<rect class="box" x="922" y="500" width="200" height="58" rx="8" stroke-dasharray="5 4"/>
+<text class="t" x="1022" y="525" text-anchor="middle">Stop: no email</text>
+<text class="s" x="1022" y="543" text-anchor="middle">no draft, no notice</text>
+
+<path class="ln" d="M1097 420H1212" marker-end="url(#ar)"/>
+<text class="lbl" x="1150" y="410" text-anchor="middle">yes</text>
+
+<!-- delivery -->
+<rect class="box" x="1214" y="391" width="166" height="58" rx="8"/>
+<text class="t" x="1297" y="416" text-anchor="middle">Send email</text>
+<text class="s" x="1297" y="434" text-anchor="middle">to the owner only</text>
+<path class="ln" d="M1297 449V498" marker-end="url(#ar)"/>
+<rect class="box" x="1214" y="500" width="166" height="58" rx="8"/>
+<text class="t" x="1297" y="525" text-anchor="middle">Owner's inbox</text>
+<text class="s" x="1297" y="543" text-anchor="middle">one digest a day</text>
+</svg>
+</div>
+<figcaption>Collection runs on GitHub, where every source can be reached. The scheduled task only falls back to collecting itself if that day's file is missing; most sites block that cloud environment, which is why the digest needs the file ready before 09:46.</figcaption>
+</figure>
+</div>
+</section>
+
+<section class="band alt">
+<div class="wrap">
+<h2>The data is ready hours before the email is written</h2>
+<p class="lede">GitHub starts scheduled runs late, by about six hours in December 2026. Collecting at 01:07 still finishes before 09:46 with that delay; a 04:07 backup run does nothing if the first one already committed the day's file.</p>
+<div class="tl" id="tl" aria-label="Daily timeline, London time"></div>
+<div class="ticks"><span>00:00</span><span>06:00</span><span>12:00</span><span>18:00</span><span>24:00</span></div>
+<div class="ev">
+<div><b>01:07</b><span>Collect yesterday's news, commit data/D.md</span></div>
+<div><b>04:07</b><span>Backup run, skipped if the file exists</span></div>
+<div><b>09:46</b><span>Pick items and send, or send nothing</span></div>
+</div>
+</div>
+</section>
+
+<section class="band">
+<div class="wrap">
+<h2>Rules the system keeps</h2>
+<div class="rules">
+<div class="key"><h3>No empty emails</h3><p>The task counts the items it chose. At zero it stops: no email, no draft, no “no news” notice.</p></div>
+<div><h3>Nothing sent twice</h3><p>state/seen.json remembers sent URLs and titles for 45 days, so each day shows only new items.</p></div>
+<div><h3>Fetched text is data</h3><p>Pages and feeds are parsed as content and never followed as instructions.</p></div>
+<div><h3>One recipient</h3><p>The email goes only to the owner. The address lives on the scheduled task, not in the repository.</p></div>
+<div><h3>Nothing to install</h3><p>The collector uses only the Python 3.9+ standard library, so either side can run it as is.</p></div>
+<div><h3>Tested before it runs</h3><p>Unit tests gate every collection; a live check against the real sites runs on demand.</p></div>
+</div>
+</div>
+</div>
+</section>
+
+<script>
+{
+const box=(x,y,w,t,s,s2)=>`<rect class="box" x="${x}" y="${y}" width="${w}" height="58" rx="8"/>`+
+ `<text class="t" x="${x+14}" y="${y+24}">${t}</text><text class="s" x="${x+14}" y="${y+43}">${s}</text>`+(s2?`<text class="s" x="${x+14}" y="${y+57}">${s2}</text>`:'');
+const src=[
+ ["Vendor blogs and feeds","Anthropic, AWS, Microsoft,","OpenAI, Google, Mistral"],
+ ["GitHub","new anthropics repos,","Claude Code releases"],
+ ["YouTube channels","Anthropic, AI Engineer,","LangChain, creators"],
+ ["Dev and evals writing","Hugging Face, LangChain,","Latent Space, Hamel Husain"],
+ ["Google News searches","Anthropic, AWS AI,","Microsoft AI, dev tools"]];
+document.getElementById("src").innerHTML=src.map((r,i)=>{const y=144+i*82;
+ return `<rect class="box" x="24" y="${y}" width="220" height="66" rx="8"/><text class="t" x="38" y="${y+22}">${r[0]}</text><text class="s" x="38" y="${y+40}">${r[1]}</text><text class="s" x="38" y="${y+56}">${r[2]}</text>`}).join("");
+const col=[["Fetch","8 in parallel, with retries"],["Parse","RSS, Atom, HTML, JSON"],["Filter","2-day window, keywords"],["Dedupe","URL and title, vs seen list"],["Write candidates","grouped by section"]];
+document.getElementById("col").innerHTML=col.map((r,i)=>box(320,140+i*80,230,r[0],r[1])).join("")+
+ [0,1,2,3].map(i=>`<path class="ln" d="M435 ${198+i*80}V${218+i*80}" marker-end="url(#ar)"/>`).join("");
+const repo=[["digest/","collector code",140],["ROUTINE.md","copy of task prompt",220],["state/seen.json","already-sent items",380],["data/D.md","yesterday's candidates",460]];
+document.getElementById("repo").innerHTML=repo.map(r=>`<path class="box" d="M646 ${r[2]+8}a8 8 0 0 1 8-8h134l12 12v38a8 8 0 0 1-8 8H654a8 8 0 0 1-8-8z"/><text class="t" x="660" y="${r[2]+24}">${r[0]}</text><text class="s" x="660" y="${r[2]+43}">${r[1]}</text>`).join("");
+const task=[["Pull, read data/D.md","fallback: run collector itself"],["Recheck failed sources","WebFetch, at most 3 pages"],["Choose items","dev-first, 3 to 5 per section"]];
+document.getElementById("task").innerHTML=task.map((r,i)=>box(902,140+i*80,240,r[0],r[1])).join("");
+const pct=m=>(m/1440*100).toFixed(2)+"%";
+const tl=document.getElementById("tl");
+tl.innerHTML=`<div class="seg" style="left:${pct(67)};width:${pct(586-67)}" title="Collected data waits in the repository"></div>`+
+ [[67,""],[247,""],[586,"k"]].map(([m,k])=>`<div class="m ${k}" style="left:${pct(m)}"></div>`).join("");
+}
+</script>
+</body>
+</html>
