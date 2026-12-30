@@ -1,0 +1,775 @@
+{
+ "date": "2026-12-29",
+ "window": [
+  "2026-12-28T00:00:00+00:00",
+  "2026-12-30T00:00:00+00:00"
+ ],
+ "generated_at": "2026-12-30T07:51:29+00:00",
+ "items": [
+  {
+   "title": "Claude v20.10192.1",
+   "url": "https://claude.com/docs/cowork/changelog#v20-10192-1",
+   "published": "2026-12-29T05:53:37+00:00",
+   "summary": "Claude releases an update with Claude Code 2.1.358 and refreshed SSH host support.",
+   "section": "Anthropic",
+   "source": "Releasebot (Anthropic)"
+  },
+  {
+   "title": "Claude v20.3155.1",
+   "url": "https://claude.com/docs/cowork/changelog#v20-3155-1",
+   "published": "2026-12-29T05:53:37+00:00",
+   "summary": "Claude releases a substantial desktop update with Claude Code 2.1.358, stronger SSH sessions, improved browser and task reliability, expanded memory and media support, new admin controls, local designs and slides, broader connector access, and fixes for crashes, freezing, lost messages, and files.",
+   "section": "Anthropic",
+   "source": "Releasebot (Anthropic)"
+  },
+  {
+   "title": "Claude v19.39161.8",
+   "url": "https://claude.com/docs/cowork/changelog#v19-39161-8",
+   "published": "2026-12-29T05:53:37+00:00",
+   "summary": "Claude updates its bundled Claude Code version to 2.1.354 and refreshes SSH host support with updated helper and launcher contracts.",
+   "section": "Anthropic",
+   "source": "Releasebot (Anthropic)"
+  },
+  {
+   "title": "Opinion | I Would Have Made a Great Tech Overlord - The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE83OE9FTGk5SlBnSmx4bm90TV9hUmxTQTR4eTlNNDFMbEF1YW1FYzVpaVlRMTBFWVBtR3l0Y1R3YjljMnQtd05NQ0lHTTNSb2dVaGZ6NnZLakt3RE1nXzdtbHBWSS13QV9IYWY4cGpocGRlX0VX?oc=5",
+   "published": "2026-12-28T11:00:13+00:00",
+   "summary": "",
+   "section": "Anthropic",
+   "source": "Google News: Anthropic"
+  },
+  {
+   "title": "Google follows Anthropic in blocking AI from breaking 'widely used cryptography' - Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPM0JLYUxpYzV4aXNNSEhKT2U0aHcxWWtndXpXcDZwcVowczFnTV8yclNGcWo0MTdiZ0dvYzlrdzNRSW9kclowQjVJR19SdXpQLUpqYXBmNmZsU19hV1RQZGFxSVVIRzM2NjRKQlk2VG82ckVSWmVkdk9kdm1hWWpzNS1Uci11Ukh4dG5sYlNjWWNEbXNWSlNJQ2NSdzl6anhQYk5FT05acDgzVVNoV3BoY2xTdWNRRDB1eVpxSFV4RHVWTGphOFhDcS1QQTlGRHlVaFp0ZQ?oc=5",
+   "published": "2026-12-28T14:12:22+00:00",
+   "summary": "",
+   "section": "Anthropic",
+   "source": "Google News: Anthropic"
+  },
+  {
+   "title": "Every Time Anthropic Introduces a More Capable Model, Claude Gets Less Useful - Inc.com",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUkN5eVRRUHRKUDhCTlU3dGhId3h5Z2NMQXlrQUlMLW95R09uY05hdlp0R0xGMWRwWERxcnB0V0hEc2RBd05fdUJlRzJFdTFjaXl2dWs4V3VSczRMMXhSbHlmU291NUpDLVEtNFY3SmhnbFNGMGJWRzhkSHNDRUNPZEdwcFdsTWFqR3RqakRYdFFfSnIwYmRtc1lxc3d4SV9xSzhhV0pWbGc3WlVBSFVvX2NyaGZqY2M?oc=5",
+   "published": "2026-12-28T21:08:27+00:00",
+   "summary": "",
+   "section": "Anthropic",
+   "source": "Google News: Anthropic"
+  },
+  {
+   "title": "Anthropic removes Claude feature that silently scanned your devices - The Verge",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaVNjNzZWT3dKLVVwdlZ0dzUwTmYwNVBQSV8td2lNOUFqeDRjN3dXelV1RVMtRFljSFFnSVp3VFB2cmp3S0FoYkdkYXhRc1I5RE43dWo2NGVmeU1MNTNFcGdtQkx1OE9VQmpsNmMwUU1remdTaXl1cV81cFF2dlhhMXZwbGh3T2N1QXNVQWxqZlFuYXhQRjFEV2Z2QnhFdVJpVEFOOHdLbjQtem02eFBz?oc=5",
+   "published": "2026-12-29T11:11:29+00:00",
+   "summary": "",
+   "section": "Anthropic",
+   "source": "Google News: Anthropic"
+  },
+  {
+   "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code - The Hacker News",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOURhR3dNa2oxVHN0NmJfV2FiRUZBc1dKY1N4Sk1Tc3NRUC1XTkF6SDJyTFVJYk10SmF2d2dyaTRYMmlfV3RsYzY4RHpUWFlrcEZTNktwaW9kZE55cU92WERVS1dTejBxZ2g4cjZtN0FGbF9QcnR5VXM0anhSUnFxYUpPSFk?oc=5",
+   "published": "2026-12-29T16:11:00+00:00",
+   "summary": "",
+   "section": "Anthropic",
+   "source": "Google News: Anthropic"
+  },
+  {
+   "title": "Anthropic staffer apologizes for Claude test that critics likened to spyware: 'That wasn't okay at all' - Business Insider",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOHVGc0V0ckhrUHJfVW9OWnNRenpsQmFhM25KS3d1RnczamgtT3pYRTdyOXlNRC1OeEhKWE91bENmX1cxcUlCdmlINUlQVDQzM19XZ2NEU1dqckVBTGVCZXpnelo2RGRjdG5sN3hSYnllT1h1d0ZFbWl4Y0NsbjNLTGRKaEY5V1VGdFlObjFB?oc=5",
+   "published": "2026-12-29T16:30:00+00:00",
+   "summary": "",
+   "section": "Anthropic",
+   "source": "Google News: Anthropic"
+  },
+  {
+   "title": "What Is Umber Finch? Anthropic Shuts Down Claude Desktop Tracking Tool - Forbes",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVmV6X2x3MV92TXVpUXJiMHgyclc0enJ6OXRGWllway05eEI2M0Y3TkhLYlp2bWpKV2RrWVBDekFhU2VvVWZacTBYc1Y3UW8tN2E4a0FDQWZsZDZETDEySFBkajJIbzdrSUU2WTQ2ZlRBUFBGSE1qUFJHVHVXbzUyQ3pSRlFJQTVQYV82U1c2QWhteTh5TkxCLVpwbk04TEl5NlFCLXhONVhJbzI4c1EyYVEycmNKQVhrWVJ3OE1iSXM5cFVyV0hv?oc=5",
+   "published": "2026-12-29T16:33:16+00:00",
+   "summary": "",
+   "section": "Anthropic",
+   "source": "Google News: Anthropic"
+  },
+  {
+   "title": "Anthropic's A.I. Found 270 Potential Biological 'Discoveries.' Now, the Company Will Pay Scientists Up to $100 Million to Test Them - Smithsonian Magazine",
+   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOQ2wwWlc0T2dhemYzUXctdUlURS0tcVRvMG16c0o5TkhHTzM2ckJjaDFJeVdIZ19ieHpTX1ZXTC1VYTdtZWxQc25BTTdoUlI4Nlp2alJRZlJzM2pob0ZRYjFqb1JQaUllcW1sSW5lSnUzRnc2TXBvQkxMZ3poNG81am45MnV4dUV3Nm01UkRsVXVxLUUtd1YwSnNoVWRaYU40UVZHWkctSTFxMG9sUHVCeloyZ0gxSE5MLTNNeUdPc28yZ3BDbjV3ampTWi1HRUR5M2NzRkhtZTF1OWNpRXhjLVgwcnhzc2FJY2RSaGt0bVQ1NTh6MFUyMTM0WVA3RXlGWjRIYnliVQ?oc=5",
+   "published": "2026-12-29T16:38:44+00:00",
+   "summary": "",
+   "section": "Anthropic",
+   "source": "Google News: Anthropic"
+  },
+  {
+   "title": "Anthropic Removes Device Fingerprinting Code From Claude Apps Following Public Backlash - Engadget",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWGVQbVY4dnJ3STRFNlgxSVVrN1JKV3U4VXJmV29kenN3Q1h2THNyUkYtNHZPRUlwckRrZXMxQ2ZUN0VycG52NzJnOVE5NzJJYTZuajRZRTNqdl9MbTdpREhUMVBIcHR4QTd1SnotOXd4Y3ZIdW1kOFpsb2FQTnhWZkFEeU1VdVRLeDZHSGhRNUluUzNXVnQ2SHFMYw?oc=5",
+   "published": "2026-12-29T16:40:41+00:00",
+   "summary": "",
+   "section": "Anthropic",
+   "source": "Google News: Anthropic"
+  },
+  {
+   "title": "Anthropic disables hidden Claude fraud test after spyware accusations - Financial Times",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWDB1bVRLQ0cwRnF4dENnZWlPVFZ3UGFHVmtscWlNSUFhVEwwcFVSWFNMQmNlN1dFcVVyai1qM1FubmJDVUhhUlMwbW82dFZVaExhWFJCR1NLeEZKWlIxU2VPemVDeVdaTTZ5RUl5d0NXZWViY0FMak9MN05peS1WVnJRRG0?oc=5",
+   "published": "2026-12-29T17:50:04+00:00",
+   "summary": "",
+   "section": "Anthropic",
+   "source": "Google News: Anthropic"
+  },
+  {
+   "title": "Anthropic axes Claude desktop 'fraud prevention test' amid privacy criticism - Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOalVwYUtCeEJ3d0ltWDJDeWlldjdUVzRKaWl5STU3b2JKMi04bl96bDVNQ1R4dC1xZ193RThtdGhvbXBZVmFaZGUtQlZzanMxWEdJLUhISjg5TW1PcGhiamU5WXdKOVZOZXM2SVV5aVRTdUhNN1JkZnFJd0JkbHNXTllRQ3Z3ejZ4bzNyYlRpOHpmZzd0OXFUa29PSUhsMlp6cmtJUlBERVU2STJHSUdORzVvcWptUkNPdWU3VmpDbnV6emh5UVVMdzlKdVc1WVU?oc=5",
+   "published": "2026-12-29T17:59:27+00:00",
+   "summary": "",
+   "section": "Anthropic",
+   "source": "Google News: Anthropic"
+  },
+  {
+   "title": "Could Anthropic Stock Hit $1,000 in 2027? Here's What One Expert Says, and What the Math Shows - The Motley Fool",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNeFNHNm9wZ2hIVURKQU5FTFVXZXpCemVCbGJ6eDlPX2lIWVhaTlktVmRZN0xObTJVeFNyY29WNmZmQmY3d3NVWmFnbDhtMWNEeGkyYXQ1MElMY3hHMmFQYVowSVBZb1NzZU1wRm5ZNlAtX1VxN1dockYwdWtBRWlNaTNqeGFPbHR5SkFYS3pWVzhRaE1oZ1RpSWtGVHlyVUNpaEJ4UE1KaG5GYWQta3hIb1F3SEdGQWo1WVpPaDZhM013SUV0cFVhOHF6MU9wLW8zcml3?oc=5",
+   "published": "2026-12-29T18:03:02+00:00",
+   "summary": "",
+   "section": "Anthropic",
+   "source": "Google News: Anthropic"
+  },
+  {
+   "title": "Anthropic turns off cybersecurity test after AI scanned users’ desktops - The Guardian",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNY0k1SUFYZ1VfYmFJaTB2bW5oWVYzcUZIRzVFcjdxaTZmYU8tLUluckJpQTl2Z0wzUzZib1RJdFprYWI4bms1UEFQak5UQjk0TEVQa3ZqNnFaM0hVZUUzS1BNMkNDSW84eXFWeEZuODdHbjZLaHM2UExrTVVMZW5ZUXhyV2ROeTFiSndsT2RhdUVpY2paS2Y3NkVPRVN0VDJPcmJr?oc=5",
+   "published": "2026-12-29T21:57:00+00:00",
+   "summary": "",
+   "section": "Anthropic",
+   "source": "Google News: Anthropic"
+  },
+  {
+   "title": "Anthropic’s New Data Policy for Opus Model Sparks Backlash - The Information",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONThXaVNlTFJjdFdwazBVREg5Z0J6c0ZIYUVMLTcwdVh1MzRFUlpTRkRsSmdqNldJUXI2YnJIdDJUb1dnRVdMQTcwRWhyTS1JejREeXNELVpmdWNxMzJJNE1qUGMzR043RUk2bmljdzJ1Y3JLekFlVERhc0xaWUtrUTA1Rk56dzRtMUdLVEdMTXpmazAzN3kzenRlTUVXbWVqSzhXLURNNVZCbVU?oc=5",
+   "published": "2026-12-29T22:48:00+00:00",
+   "summary": "",
+   "section": "Anthropic",
+   "source": "Google News: Anthropic"
+  },
+  {
+   "title": "No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore",
+   "url": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/",
+   "published": "2026-12-29T16:50:05+00:00",
+   "summary": "Coding agents increasingly run unattended, with no human present to complete a browser sign-in. This post shows how to give each agent its own short-lived, revocable machine identity and governed access to models through Amazon Bedrock AgentCore gateway inference targets, using the OAuth 2.0…",
+   "section": "AWS",
+   "source": "AWS ML Blog"
+  },
+  {
+   "title": "Reuse Layer: What compounds when AI engineers leave the room",
+   "url": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/",
+   "published": "2026-12-29T16:52:04+00:00",
+   "summary": "When forward-deployed AI engineers rotate off, the prompts, pipelines, and reviews they tuned leave with them. This post lays out the architecture of a Reuse Layer, a governed catalog that ingests, enriches, and surfaces validated building blocks by intent, so both engineers and AI agents can…",
+   "section": "AWS",
+   "source": "AWS ML Blog"
+  },
+  {
+   "title": "Amazon Connect Customer now lets you disable after contact work for individual agents",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-disable-acw/",
+   "published": "2026-12-29T18:00:00+00:00",
+   "summary": "Amazon Connect Customer now lets contact center administrators disable After Contact Work (ACW) for individual agents, so an agent moves straight to the next contact as soon as one ends and the contact center runs leaner operations. Previously, ACW applied to every contact, with no way to skip it…",
+   "section": "AWS",
+   "source": "AWS What's New"
+  },
+  {
+   "title": "Monitor Amazon MWAA database health using Amazon CloudWatch - Amazon Web Services",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeVlFcUp0bFQtSVJhTlQ0MW52RVJSNE1teDRDODgzVWt6SnBPb0hrdnlibXZqRFlPTERkMkhfVHkxN3pURXZKUTROanM2Vms3X1p6SnFFajJmTDhTVVB5THpEa2t3T1JBamxCYmV4UFBqVmtxM05UcllaNWZnMUJMdXJyUk9ENUZmRkI5YXRXa3lUVGpOQ3hVY3I0bENLVnc?oc=5",
+   "published": "2026-12-28T16:32:53+00:00",
+   "summary": "",
+   "section": "AWS",
+   "source": "Google News: AWS AI"
+  },
+  {
+   "title": "Keep logical replication slots across RDS for PostgreSQL upgrades - Amazon Web Services",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWC1LQWxMMkZGSEdXRERULTVsWk4xUHRSb0tEUlRvb290Z2tPTS13TGJpd1R2cVc3Wmp3UzhhcWhCZUNIc3NPRXo1S2VWT3Jsb2hnVEVkYXJQM3FDNmtJMHViTWVaT0pCUTUxclFaMDh6cW1FUjdhWTk3MjBjM3JoaWhKN213eEdmNTNXVVM0OW1heWxTNm9WV3V6VkF5ZmV2WXc5c3FhSQ?oc=5",
+   "published": "2026-12-28T16:36:23+00:00",
+   "summary": "",
+   "section": "AWS",
+   "source": "Google News: AWS AI"
+  },
+  {
+   "title": "AWS launches Bedrock Managed Agents for OpenAI in 4 regions - MLQ.ai",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPR0Y4WVpnZHNQcEVuLWlUM2ExSVpJQlFCRExZMWI4RXlnOWxBaEJ3OFR1MHFla3RnWHZOMzROU0YtWXBTS0h1bGV4UkZMOXIwbHBiRzBLajFQbjFuNmdfRG5KUDdtMEwwYXM2cFBUVGxkYm5jdXUwYWJ5ZzNXSFpuMVliTjh6QUE?oc=5",
+   "published": "2026-12-28T17:25:36+00:00",
+   "summary": "",
+   "section": "AWS",
+   "source": "Google News: AWS AI"
+  },
+  {
+   "title": "Fix AWS incidents from OpenAI Codex with AWS Ops Agent - Amazon Web Services",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQalJ3WlkyVk1BU3dyUEtqeHJMSWpRVnNva0JKS0ctQVhzTmN0aHlYRmdwdTJUMjlCWnhPZWp1RC03TEFBNVNxU05EWWxlMzBkNTFRZ3FoZDNnWGp3a1BCTFpuVXM1Wk9zZ1U2VC1OTmFNMm9jRGJCUDFpX3lsanB1OGtDQ1o3ZGc0S2JTdEdBaEU?oc=5",
+   "published": "2026-12-28T17:43:27+00:00",
+   "summary": "",
+   "section": "AWS",
+   "source": "Google News: AWS AI"
+  },
+  {
+   "title": "Amazon Bedrock’s Codex agent preview: access, deletion and migration - NeoTeo",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQUNYWUUtN3Zkd3ZtcENlNXVDWGg2bDhnczNlVE9iR1ZVWnBJRGE4ZnV3czA1Y1lXU3pVMExwTUgxOEdoZlpFQ0xoTEVrdVdOTUhySU9NQ1lMaGNQYUxVczVROW5rWm5zbGlnOVczVGlrYllrTXFZRXl6bXFUdl9FM2VYZERNblg0dzB1ZWltMklCVmFvU0E?oc=5",
+   "published": "2026-12-28T20:50:23+00:00",
+   "summary": "",
+   "section": "AWS",
+   "source": "Google News: AWS AI"
+  },
+  {
+   "title": "From dreamers to builders: Inside the first AI Skills for Entrepreneurs event - Amazon Web Services",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOU0l5alpmZHVGR25GNTFubXlreWNteVkwUlVBUm1IVVBZdkVJTlBDUnZBMFNuTmwyNllfMDRTRjVoekx1U3hMNWdDSTQ3UU9PdTlQYTNVcHFvMWRLRjY0VVJMd0xRMGpGaVRmZ3hvM200ZXpocEFQZDY0RXh6LVZMYjZTNHo2cUUyTGZoZmxLZjRZT2xTbmNJdFZrUXVrRXNreXEzdnhNd1V4NnkyOTdMVUtGUHhXLVhLbVFaeQ?oc=5",
+   "published": "2026-12-28T23:09:10+00:00",
+   "summary": "",
+   "section": "AWS",
+   "source": "Google News: AWS AI"
+  },
+  {
+   "title": "Amazon Bedrock Managed Agents for OpenAI Enters Preview - Emergent",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4zQ28wNmYwcG1UWnJIck5XWmpCb05FTl9TWU9fWDhucHNUa3FqUU5iYm9BUDRiTjJnLWtEVkhOZDhMYVRfcnphbVYyMTBTbFpoaVZxVlZmanhKM09keDdGOUZod2YyUVNWOXBnWDlTQjlBRmZwMkFHNQ?oc=5",
+   "published": "2026-12-29T00:58:21+00:00",
+   "summary": "",
+   "section": "AWS",
+   "source": "Google News: AWS AI"
+  },
+  {
+   "title": "Amazon Bedrock Managed Agents for OpenAI in Preview - remio",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUEZWTjI1UmRYM2VYeGJQS2tSN2I1NHp1TXRaNThFN0c5NGpzZ2thTVZteWZIWVFzOEpMclh2dTY4Umk0ZGVmWVdCMWVITlNLRVZZZzNBZU1qb3VjVWViQk11VDl1N1ZCVzUwUTlOUlhmanRLMDhzXzhXVXp4YUZIWFdiMGVMMUpP?oc=5",
+   "published": "2026-12-29T06:25:16+00:00",
+   "summary": "",
+   "section": "AWS",
+   "source": "Google News: AWS AI"
+  },
+  {
+   "title": "Amazon Shares at $274.34 Stay Above All Key Moving Averages as AWS AI Push Faces Overbought Signals - BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0taE1KUFN0X0h1NTlUakk1RmZSY2hXbHVmQlZycWpqM2FJQzZ3MjRxN3NPWnRiSTcyUC1nU19peFB2U1ItN3QyOGszWjFpR1JjQ0hXb281NG92MGQ0UkN3b1pnUno3QmRkNGVCSHpoMmw5X2xPd2c?oc=5",
+   "published": "2026-12-29T08:55:00+00:00",
+   "summary": "",
+   "section": "AWS",
+   "source": "Google News: AWS AI"
+  },
+  {
+   "title": "Amazon Bedrock AgentCore Guardrails - App Developer Magazine",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBiTC1tWW1nYThBOEZlQVlnWkJRT2xJaWV4UkRtdWRfZkJpNVRJRE5pT3laTGRabFNaYktkb2Z3cF9TYTYxbWw5ZE43Rlg1Y05CNV83SVVJYWUyNGFvZ05MVm5uOVItckdxZHR6dDdWSGd0eDdETl9Zcg?oc=5",
+   "published": "2026-12-29T12:30:23+00:00",
+   "summary": "",
+   "section": "AWS",
+   "source": "Google News: AWS AI"
+  },
+  {
+   "title": "AWS AgentCore sets V2 as the default for new runtimes. - Forkast News",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcXZDN2xpT0w5bzRRTzkzV295bEY2cUpMeV9QNmZZbkxQeFVSYlpUVktOUHJzc2VzMlI5dUN0VkpNOU4wTWs0bFNMRVVmNW1Bc0xCMWJGa3ZqVUJjNXdJeFNuZmt6d09Xa3NfaC1PZkZ0TlJzd1p5SzN2STgydFR3cw?oc=5",
+   "published": "2026-12-29T16:10:39+00:00",
+   "summary": "",
+   "section": "AWS",
+   "source": "Google News: AWS AI"
+  },
+  {
+   "title": "How Standard Chartered Bank strengthened their transformation from adoption to value creation - Amazon Web Services",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1vZGlUb1ktaW1QRHNsQkZsSThSaVRLSlBXN2c4NkhQQzFaUVMxRjc5dWVWODZwMlQwZzhYa2FtX19YRmgxbUcxNDdsV0NrUjZJTVNtc1RfUk9zTWR2NEw0?oc=5",
+   "published": "2026-12-29T21:03:21+00:00",
+   "summary": "",
+   "section": "AWS",
+   "source": "Google News: AWS AI"
+  },
+  {
+   "title": "Microsoft researchers test whether AI coding agents can reject unnecessary advice",
+   "url": "https://commandline.microsoft.com/software-factory-experiment-learning-loop-vs-conversation-loop/",
+   "published": "2026-12-28T19:51:28+00:00",
+   "summary": "The post Microsoft researchers test whether AI coding agents can reject unnecessary advice appeared first on Source.",
+   "section": "Microsoft",
+   "source": "Microsoft Source (AI)"
+  },
+  {
+   "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+   "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+   "published": "2026-12-29T16:00:00+00:00",
+   "summary": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge. The post Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong appeared first on The GitHub…",
+   "section": "Microsoft",
+   "source": "GitHub Blog"
+  },
+  {
+   "title": "Microsoft AI chief warns AI agents could pay failing states to host or protect their data centers - Digg",
+   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1TQk9kUk83Wm1jdjBZbEpOMnBMbWVYNlVjMUtvTjVINmVHV1Nnd01leEd0X0JvaVhpalVMWWRsN0ZZUQ?oc=5",
+   "published": "2026-12-28T08:29:29+00:00",
+   "summary": "",
+   "section": "Microsoft",
+   "source": "Google News: Microsoft AI"
+  },
+  {
+   "title": "Legal Aid of North Carolina tests Microsoft AI tool after funding cuts - WUNC News",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1tVWZiMXRDLVA5TWFVbFhFa0FoTkdZTGp1Mjdyak5JQ2RhcmZycXlSbS1ZdE41cGZZcUlROFhUVXhUWlAycVNacnVLSmZBb0FUcEdQRGU2N2kwUTloVkRZOG90OE1JOHpPUWJqY3N4TFE5QQ?oc=5",
+   "published": "2026-12-29T12:00:00+00:00",
+   "summary": "",
+   "section": "Microsoft",
+   "source": "Google News: Microsoft AI"
+  },
+  {
+   "title": "Lawyers, Accountants, Managers: Microsoft AI Chief Sees Most Of Their Work Automated By Aug 2027 - NDTV Profit",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNODEyRkFSX0FTYlVhczdYMkdjQ3BmRFBXUVgzSXRkaDZTYjdFYmVtLXpua3NXai1HTkZXc3gzalRPRkNXemRKSXhmaFp3cl9mRjZwN0RUNkZRTTZxVWVlV1ZUWmRfVGV1ME9NUTZvZDVpOFNqc3R0REJvdEg5ZGpycHR4azI5ZGRfeGpWYXphYkRqVldpUVhkR2FLOWNEb0ZVUmI2NGJTTDVBUldreE16dnVSTG1JYWpsOW8waDl3c0ZXRi1QYmxXb1I5d3FOTDJSeEhqUTJaWQ?oc=5",
+   "published": "2026-12-29T16:58:45+00:00",
+   "summary": "",
+   "section": "Microsoft",
+   "source": "Google News: Microsoft AI"
+  },
+  {
+   "title": "Microsoft AI chief predicts AI will surpass human intelligence by end of 2027 - Anadolu Ajansı",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYksxejlUX0w2ZzFlaE9WbUo3bGNsV1VUVEZabHFLNF9iaFZQMG5qek1xUHBuc0QxYi1lbG5LaGFnakQxd1RXMjRjZlFxd0QzZXhXTlBvR3FrNWo1c1FJVEdBRS1QZk9vX0tnOTZxMzVweUg4VmNkY1J0NllQeDEtd2pHZ292b21UWTAzOUtjQllhTEx5YTVLT0lLUU9ORzBzaVVmT2RXVUpnZEVZZVJZMkZtNGZCa3c?oc=5",
+   "published": "2026-12-29T17:22:07+00:00",
+   "summary": "",
+   "section": "Microsoft",
+   "source": "Google News: Microsoft AI"
+  },
+  {
+   "title": "Microsoft AI Chief Predicts A Major AI Disaster In 2027, Says Only That May Force A Pause - NDTV Profit",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPV3RJVnpYeTJINWhXQU1acThWM3VhQjVnQjVfX0xEZFdJVVB5UEFtMUN2UWJPbHl1eXRiU3Y2ZzJVUVgxbkg4Sml4ajNGcUMxOEZlSlJncWNvWGJ0aE1ScTFHX1Jqa082Y1YtdWU0Yjg1SVZ0bkI2QU5nclVGSTloTVlxZmJtNkx0WWlWOV9oZWNOZjhHLURTekxVaVZ5bV9ITEI2UXNvMTh4N3kzTVlfRksyRzBvbXZHUE9DMG9sX09wMXlNdG9CdDZGZkNuWEox?oc=5",
+   "published": "2026-12-29T17:40:08+00:00",
+   "summary": "",
+   "section": "Microsoft",
+   "source": "Google News: Microsoft AI"
+  },
+  {
+   "title": "Will People Campaign For AI Rights In 2027? Microsoft AI Chief Says Yes, And Warns Of Danger - NDTV Profit",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPUDBaUHl5TFBWM3Bidmc0WlZXNGFvRFJRdXNERXcwODhBN3FrSmhCOUFPWC1RM2J1V3BNU2RWbHdDXy1OeEQtN1A3em1STktpNVptbFA4ajh3Z2gzM09kcXY3QUlKdmhpTUswYUdIS0VaZlhoUE1fYjlkZldBSkROME1uUF9NS2pZT09xRjJqS0ZUWU5hakFSZkJrVDJOVGlobDVfempZcFdsOGdoOTVUWVprbFZhLUZNOUxjRU1heGRsdGFFOTNVUDVKWTFocTl4T2pB?oc=5",
+   "published": "2026-12-29T17:44:38+00:00",
+   "summary": "",
+   "section": "Microsoft",
+   "source": "Google News: Microsoft AI"
+  },
+  {
+   "title": "AI Got 80% Of ER Diagnoses Right, Doctors 47%: Microsoft AI Chief Says AI Will Beat The Best Doctors - NDTV Profit",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQYnlrRDZhS2VUZDN6MnZtbktGXy1weTZyYjhyVUx0dGJHUFpwLWZ5ZEp2Y2pRQVV0UVZuRVBfVlloeDE0ZmZWUW1iRkEwQTdRUzNTNkdCODdialhtZTBJLWtsWDNXbks4OXFPOFVwcGg2RFdVbmJOVnF0YjlraUhPMXdTMFBJeUg2Y0tZajNFOVJsMDhSbGVlTjBaX0Y3bElYRWJOdWxsY25qbnY2YjBMODRxdzk5VzNmNmVNb2I2YXJHX1pBVnNQMVE1UXItUjRwNWhpRHdDLUhmUGM?oc=5",
+   "published": "2026-12-29T17:52:36+00:00",
+   "summary": "",
+   "section": "Microsoft",
+   "source": "Google News: Microsoft AI"
+  },
+  {
+   "title": "AI Agents That Run Companies And Pay Their Own Way? Microsoft AI Chief Wants Them Banned - NDTV Profit",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdXV5YnJONndORlcwQ2JMRzhSTzgxUTJSYTdmbTRsQm01VnFGdTRhcXlienh2dkZELXpMQ1dLQ3FnRkNFekdqX0pfUnNhYUZNcjZXME1LQzBjWjNaSERTRGlWWWVBbG9NWF81eGpyWXRvNGttLUNyYi1xTmNyWnRiaFkyQzNEVlpuS0hnTzBYclktYWpMd3FOYk81czZkS2czME13M0IwSUlPOEkzYkVROGxwYjlUWE9rU3pDWmxwdFVzTks3WWFwUEkzbHBHNUU?oc=5",
+   "published": "2026-12-29T18:00:31+00:00",
+   "summary": "",
+   "section": "Microsoft",
+   "source": "Google News: Microsoft AI"
+  },
+  {
+   "title": "\"Deeply shaken\": Microsoft AI CEO Mustafa Suleyman says AI will outsmart any human by end of 2027 - Inven Global",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUFc1UnlsNlVDeUV0enZLVEhKanFfdXV5OFJ5T2thM21pZks2Q3J3MkV2eWR3Skx6TUFyU09fTWwwYTZudTkweVBsWUF4eUxoVGVMRHpYSGJwVjZkVURQcU5ONTBUTzhEeU1wcHQ1R25NelVzYWdhZjA4QnA5QVVvU040aUotYU5QRW83MHBhbFpDVVhCN1kwQ3pVQ2xNQ0VhMTM4RkUzZWp1YU5zVjZVVDllc0RUc0QzSU5QUm15eGxBZHlkUWVhUHgtSS1ET09PaEJR?oc=5",
+   "published": "2026-12-29T21:19:12+00:00",
+   "summary": "",
+   "section": "Microsoft",
+   "source": "Google News: Microsoft AI"
+  },
+  {
+   "title": "Eval Engineering Skill: Build Evals From Repo Context and Traces",
+   "url": "https://www.langchain.com/blog/towards-automating-eval-engineering",
+   "published": "2026-12-29T03:12:48+00:00",
+   "summary": "LangChain's Eval Engineering Skill inspects your agent's repo and traces, proposes evals through user interviews, and outputs runnable Harbor tasks.",
+   "section": "Dev & architecture",
+   "source": "LangChain Blog"
+  },
+  {
+   "title": "Customer Experience (CX) Agents in Production: Lessons from Lyft, Vodafone, and LATAM Airlines",
+   "url": "https://www.langchain.com/blog/customer-experience-cx-agents-in-production-lessons-from-lyft-vodafone-and-latam-airlines",
+   "published": "2026-12-29T03:13:37+00:00",
+   "summary": "Customer Experience (CX) Agents in Production: Lessons from Lyft, Vodafone, and LATAM Airlines",
+   "section": "Dev & architecture",
+   "source": "LangChain Blog"
+  },
+  {
+   "title": "5 Questions Engineering Leaders Should Ask to Drive ROI",
+   "url": "https://www.langchain.com/blog/engineering-leaders-roi",
+   "published": "2026-12-29T20:05:45+00:00",
+   "summary": "Measure coding agent ROI with cost per merged pull request and cost per completed task, plus five questions engineering leaders should ask about spend.",
+   "section": "Dev & architecture",
+   "source": "LangChain Blog"
+  },
+  {
+   "title": "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion",
+   "url": "https://latent.space/p/ainews-declaude/",
+   "published": "2026-12-29T06:27:20+00:00",
+   "summary": "December 28, 2026 — Gergely Orosz uninstalls Claude Desktop. Three of the top four stories on Hacker News were about Anthropic.",
+   "section": "Dev & architecture",
+   "source": "Latent Space"
+  },
+  {
+   "title": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
+   "url": "https://latent.space/p/dailygram/",
+   "published": "2026-12-29T21:57:06+00:00",
+   "summary": "You ask a conference concierge which talk to go to next. It finds the right session and gives you the right room number. How long did you spend listening to dead air? Kwindla Hultman Kramer, co-founder of Daily and Head of Open Source at Deepgram, bui...",
+   "section": "Dev & architecture",
+   "source": "Latent Space"
+  },
+  {
+   "title": "Tencent Hypa Robot Agent: 64.7% Claim vs What Is Verified - explainx.ai",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaFl1Sm1VV3Q3MGxGSU1kYk9LSlRTRTBoNUd5djdKZ0NEaUcyblllaUJtSl95bG9oZDRRWXBWYVRnQkFxcUx0RnJOUERSWkRGbjFzaU9DZWh4SmhOcWhORDNUTTFSN0g5OE4yNzZBWU9RUlJwNFNnV2lNNElSQUJaeW9CWkxvUWRlTFlyVWhnMW9ycm8wd2NmRXRFS2FnYWlXbExv?oc=5",
+   "published": "2026-12-28T00:00:00+00:00",
+   "summary": "",
+   "section": "Dev & architecture",
+   "source": "Google News: dev tools"
+  },
+  {
+   "title": "7 Optimization Strategies to Overcome AI Coding Tool Limitations - Baidu AI Cloud",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB3NVFQeDFpOG8yRzJ4X09ZakhHdkc1b0xlVmgtTS1laTNpSlhrQmVzUXdCei1YLTBNSV85YWoyNWlXSi1kNHRHd2hOTmFoOTQwQnYzR2NoNA?oc=5",
+   "published": "2026-12-28T02:33:09+00:00",
+   "summary": "",
+   "section": "Dev & architecture",
+   "source": "Google News: dev tools"
+  },
+  {
+   "title": "Why AI Coding Agents Are Creating 4 New Markdown Files in Your Repo - YouTube - Howl.Link",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9VTm0yU29vMi1HS1JyLWdacFRqRXI5Z09pdElGek1VWFJ4YWFZanlkeGpleU1UTEJ2TTZV?oc=5",
+   "published": "2026-12-28T04:30:20+00:00",
+   "summary": "",
+   "section": "Dev & architecture",
+   "source": "Google News: dev tools"
+  },
+  {
+   "title": "Freebuff Brings Total Funding to $15M for Ad-Supported AI Assistant and Coding Agent - AI Insider",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOd09HcVd2QUNkQmN5OHlhdE82YnJlQVVxYjFTSklFYlhoSGlLcWI2MEdxT29CLUFvMGVrZEtpd3RIaWNPOVJ5QTlvY0U3em5DSGxBZGswOVhxRjJreGNoNWlFTnNvMVhVdXZqZFQzV3NaUmh6QmtMVmpPdVAwU2N2RlRScVdGM0dSVEU1MmRLVGVxWGNDYzB0NU1KajdhVVFYXzJOT0wyaWFsOXNYWl9VaGc3WVZ5ZV82aUIyTkhn?oc=5",
+   "published": "2026-12-28T09:11:34+00:00",
+   "summary": "",
+   "section": "Dev & architecture",
+   "source": "Google News: dev tools"
+  },
+  {
+   "title": "Study finds static types do not alter AI coding agent pass rates - TechGig",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUGFJLU1OSWU1TEViNkFZQ3RpTlp6d0dXUGlBSThDZFVCQU9xS3M3cjNqbEZMd1oweUxqbHlyRURqWlhyek1iWkdidDhWcmk1ekNodWxfMFlpZzdXOTVFdW9Ma2t5dFR6Z25LRFMwcERSc0JDaG5vQTUzSmJEUklZMUhkSkZEcU9xN3QyaVB5RkprSWp2WXozVmFRLTJvZkozQnlredIBqgFBVV95cUxNakwzbW8wSDNCeWo3cy1jSURTem90dTdiWXR1S1BaMXFKUmIzY19FQmpZUTRMQW9KX2Fva2ZISm5mRXhlLXVRV1JiclNSRnVZeDdjSGZ1UjJUNDN1ZjZ4NDhoM2FKREI0YmcyZDB2MTMtYTJEWng4ekN2UWIyeDZwOWZycmxqbDlnWUFyQjdfQXFWM05tT2ZhSlZDX2h0aGVfU0ZUZ3hwdGphQQ?oc=5",
+   "published": "2026-12-28T13:51:08+00:00",
+   "summary": "",
+   "section": "Dev & architecture",
+   "source": "Google News: dev tools"
+  },
+  {
+   "title": "AI coding hit the mainstream this year; 2027 promises even bigger disruption - FlipItMoney",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZEg0ZzJjQzNVZWp4WWVSX1ZYOXplZ2FGR252cGNyZVl4c3Fnbzc5cF82VWxtUHRmczNfRHI3Z3l1aVVhdWprTlBodEdlSE9HQjd2U3R5MGF1cEdCVGFQZ2tQb0pkQTVLMUtIaHRwQlJNTlVMeFBwZTB4NGEtS21IbHpnOVl3YkdkaTQ4LUlSeEFvb25tLVZYMWVBczVRcmhGcmxtSQ?oc=5",
+   "published": "2026-12-28T13:55:13+00:00",
+   "summary": "",
+   "section": "Dev & architecture",
+   "source": "Google News: dev tools"
+  },
+  {
+   "title": "Cycode warns AI coding tools are fuelling security risks - IT Brief Australia",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNUFEbWo3Rm95TjZRNnNSTUdBOVhKeTkzUlpEdFNEOG04OGY2d296cjk2SUQtRVdtTGR4YVd3RElZTzdZTzBKZm9vMWZ4aUhrNV9aWEphUDJjdkprMGNld1UwYmRqYi1Td1dVdzFxZDkwdlFuYXEwT1YyT0hQdGVSYzk2VTliMHlsXzc1NmlB?oc=5",
+   "published": "2026-12-28T14:30:00+00:00",
+   "summary": "",
+   "section": "Dev & architecture",
+   "source": "Google News: dev tools"
+  },
+  {
+   "title": "Tabletop Simulator AI Controversy: Berserk Games Confirms AI-Assisted Coding but Denies AI-Generated Artwork - KarloBag.eu",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcHVEQVd2ZHNIU2QxekxUWElJeFVGMGFibnoyQnpWWmdqc2VFSDZ6SEwtQ0RPR3JFMTQ0V1pLUDJHUkVpLUNkZjBfUC0wMHA5WE41eDI5ZGV5MU5mbkpLNDJuYzZodWUtX3dZRmNqbzJzZnlPTE12ZkRyNjBoWUNkVWJpNXFlLWdZbjNKNW9SRno5dWtNRGFUVUhYZEV4b1pUVXh0cmRYVjV5a3UyME5ad1BJRnRHOE5BeXBXYg?oc=5",
+   "published": "2026-12-28T22:58:07+00:00",
+   "summary": "",
+   "section": "Dev & architecture",
+   "source": "Google News: dev tools"
+  },
+  {
+   "title": "AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest - The Decoder",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNlk4aUJvd0NzQVNDb2FOY3VLTWdyRjlsdjdHZ2YyTjkyWTF6OXhrRUNrSng0YzlkSlBDRGozbXFrV1YxaF9xRnkwN2tid3VzTlhCTW91YjJuejloSW01ZjkwSlJGMTh0TVVBd2VxLWkzQXlab3VHcFdNX2hWckhDY0ZqQTZ4QkIyR0hCRDBXTmlIMWNBSGlsQnhiOHNzNWoyY0RJbXVzM29COVZlNUpkbVp0Z0Y?oc=5",
+   "published": "2026-12-29T10:16:13+00:00",
+   "summary": "",
+   "section": "Dev & architecture",
+   "source": "Google News: dev tools"
+  },
+  {
+   "title": "Microsoft tests suggest AI coding agents work better without a boss - Crypto Briefing",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5VOUJsdWhIaDh5MTgtYlktVTFrNkI4TXRZYkVGZWZ1WVlLcHJGeTN1dXB4SVg4c1JCbk9rV0R3NW8wNUxFeEpHZFdjV2hQQzN3YUYtazVselpiLUFYZ0NPamdNR0RPdW84OW83Z0lJVDRWbzRnYUtnek9udlM?oc=5",
+   "published": "2026-12-29T10:42:29+00:00",
+   "summary": "",
+   "section": "Dev & architecture",
+   "source": "Google News: dev tools"
+  },
+  {
+   "title": "Microsoft researchers find AI coding agents do better without a boss - Arageek",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWEszbFF2ZkxXYm1ieVdsa09rLWhEeWNDRGhWRVhyYUtpZmNnblQtUHFhRkVUMFg5Ni1taTlLM1B2am9QMC16dGF1S3VodFVLeE4tWkFCZnd3a0hDYWVnWVd5Q0l2YzZ2MHFoWDZQb1E0SGJvQUdNTE1YZ0Z0d04zVVVJanQzQlpZdDhTZkZiZ0taUmxqNVphSXhSYw?oc=5",
+   "published": "2026-12-29T11:32:59+00:00",
+   "summary": "",
+   "section": "Dev & architecture",
+   "source": "Google News: dev tools"
+  },
+  {
+   "title": "Run an always-on coding agent with Kiro Crew on Amazon Lightsail - Amazon Web Services",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPT2lMUlRhWExJcnh2NzFnUzdwajZDSlRST2ozNUh0eEhhbDdBdU9jbFdiMEdDSUd3VUlaTEVPR1owdVdkc0lJanVZMHdYMWlIZ0FQRHN0OHdVb05Ba3I1RVpIXzkwLTEwMUQwR3BQVklsLW55VVc4aTVPTkFRbnFFYUNocjFWWk1valRrU2pUUXNWRVNDWXdxeVBMODk5LS04eG1URA?oc=5",
+   "published": "2026-12-29T16:39:47+00:00",
+   "summary": "",
+   "section": "Dev & architecture",
+   "source": "Google News: dev tools"
+  },
+  {
+   "title": "claymation, a clay kit for three.js and your coding agent #ArtTuesday - Adafruit",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUVYyWEVISlVjNmtCbDFzSGJXM3lFeUZ5bnVUNUdjWjRqSHlKUG11UUNFamVtNnBDZTMxNU5JbGhHWVM2RHJTZzBsMVJLVnFmWlNaMTRHT0daaHFyQjdIb1k2SjEwaVVMbzd0TUoyLW1YdVgwY3BWSWdGaFdZbS1nYmVJV0w0UXJfekZmaFFYV011T1E1TjZMVFZ3?oc=5",
+   "published": "2026-12-29T19:10:52+00:00",
+   "summary": "",
+   "section": "Dev & architecture",
+   "source": "Google News: dev tools"
+  },
+  {
+   "title": "AI coding agents take on legacy government digital identity systems - Biometric Update",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVVQxd19EZDR3VkVDcV9Oa2Z3anhWODIwNVdVWlJyTHZzX3kxM2otMGhxSWtfOXJLTUZIN3FLd3ZJWFB0MDdESzdGMUxNcllBT2EyS2x5RzY2ZDhHUi1WZnVCdDZ3NHFhYk8tMTRjZHdjOTlkNW1pdnFTYjl1N0JqU2k3NHpDYUxfMnZYWWE1Q1BwS2N2b19SSHM2aG5oNFYtRlNIQjNhR19EQQ?oc=5",
+   "published": "2026-12-29T20:10:00+00:00",
+   "summary": "",
+   "section": "Dev & architecture",
+   "source": "Google News: dev tools"
+  },
+  {
+   "title": "Dolphin Emulator Faces Backlash Over Claude AI Coding - cwibc.co.id",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE41TUd4Q3U2SW1abFBGRFpNUkdfUzE5ZzE2aVRWZGVubDFoTjdnVTJEMUhhX2djSzVmQ1dGT3hGX1BxR21BUmdVYnBLNFU0VUQxTHduTWJ6M2czMU5IQ1Q3ZmxrZnNtWFk?oc=5",
+   "published": "2026-12-29T23:06:00+00:00",
+   "summary": "",
+   "section": "Dev & architecture",
+   "source": "Google News: dev tools"
+  },
+  {
+   "title": "😺 Claude was quietly checking your computer",
+   "url": "https://www.theneuron.ai/newsletter/claude-desktop-umber-finch-device-check/",
+   "published": "2026-12-29T10:00:40+00:00",
+   "summary": "",
+   "section": "Other AI news",
+   "source": "The Neuron"
+  },
+  {
+   "title": "Google Says a Hacker Stole Code From Two Gemini 4 Models",
+   "url": "https://www.theneuron.ai/news/google-gemini-4-code-theft-hydrogen-carbon/",
+   "published": "2026-12-29T15:31:13+00:00",
+   "summary": "Google says a hacker copied code from Gemini 4 Hydrogen and Carbon over Christmas. Could they run either model on their own? One missing detail matters.",
+   "section": "Other AI news",
+   "source": "The Neuron"
+  },
+  {
+   "title": "California’s New AI Rules Hit Friday",
+   "url": "https://www.theneuron.ai/news/california-ai-transparency-act-hugging-face-model-downloads/",
+   "published": "2026-12-29T16:04:56+00:00",
+   "summary": "California’s new AI rules take effect Friday, and some people are already scrambling to download their favorite image models. A little-known provision could change how Hugging Face and Civitai distribute AI models. There's just one problem. How do you enforce an invisible watermark on a computer…",
+   "section": "Other AI news",
+   "source": "The Neuron"
+  },
+  {
+   "title": "Did Someone Just Crack the Holy Grail of Mathematics? And No, We Don't Mean Riemann.",
+   "url": "https://www.theneuron.ai/news/anonymous-langlands-proof-math-ai/",
+   "published": "2026-12-29T17:02:30+00:00",
+   "summary": "A 60-year quest to connect distant branches of math just got an anonymous, 18-million-line reply. If the proofs hold up, AI could learn from them, too.",
+   "section": "Other AI news",
+   "source": "The Neuron"
+  },
+  {
+   "title": "😸 WATCH: His AI made plans while he slept",
+   "url": "https://www.theneuron.ai/newsletter/watch-his-ai-made-plans-while-he-slept/",
+   "published": "2026-12-29T18:05:34+00:00",
+   "summary": "",
+   "section": "Other AI news",
+   "source": "The Neuron"
+  },
+  {
+   "title": "OpenCode’s Creators Just Launched Blood, a Programming Language Built for the AI Era",
+   "url": "https://www.theneuron.ai/explainer-articles/opencodes-creators-just-launched-blood-a-programming-language-built-for-the-ai-era/",
+   "published": "2026-12-29T19:08:35+00:00",
+   "summary": "The team behind OpenCode has built a new programming language with AI agents, for a future where AI agents write most of our software. Blood has attracted nearly 22,000 GitHub stars in a week, and you can start building with it using a single prompt.",
+   "section": "Other AI news",
+   "source": "The Neuron"
+  },
+  {
+   "title": "60 of our biggest announcements in 2026",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+   "published": "2026-12-29T15:00:00+00:00",
+   "summary": "Large cream 2026 over a dark grid of animated 3D colored blocks displaying Google product, hardware, and AI launch visuals",
+   "section": "Other AI news",
+   "source": "Google AI Blog"
+  },
+  {
+   "title": "The latest AI news we announced in December 2026",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+   "published": "2026-12-29T15:00:00+00:00",
+   "summary": "Curved arc highlighting Frontier & creative models above cards for Gemini Titanium, Nano Banana 3, and Lyria 4 on light blue.",
+   "section": "Other AI news",
+   "source": "Google AI Blog"
+  },
+  {
+   "title": "Ant Group Releases Ling-3.3-flash: A New Benchmark for Open-Source Multimodal AI Agents - FF News",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTEo3SXRmZXFJN1BQZExPT0dUdUtqeFRDVTZFMnBPVFFqVE1lWWl3RXdJenhyT0xsT180T1ZjVzRnOFU4OWltYWRGQm9LN1RUSzdxb21pZVptMll2OS1abVQwMWwtbWQxTjdTN1UzSWsxRFpyc0Z0cmhUNnlzZHB2bDM1SVQxeXk2RG9Ic0Z1RW0tYXFBVE44SUhkV3p5RlF1SGRXMU9WcG1mNk1ReEpDSFVxNA?oc=5",
+   "published": "2026-12-28T00:33:43+00:00",
+   "summary": "",
+   "section": "Other AI news",
+   "source": "Google News: AI launches"
+  },
+  {
+   "title": "Fortinet launches AI agent for network and security operations - Chosunbiz",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBUY1ROVVI1ZFk3RU1fUUpkeXF6QVMxVnBnTUMxY1UyMGdudUpoalk3Qy1aVVgzRzhGQkotZlNhaGFCazBQcVBfaGJKMGJRT1Via1lETTFPdHQ3TzFIMExEX2poRlpLOFEwY1ZtS2ZEM1lQUjBFbHo4Vmpn0gGOAUFVX3lxTFA3UmJEVUVtU05yZWpMUWdQai1FZ0V4WTgtN1RrZURrZWdXc2Qza2VSVFpKMDRXU1I3Z2RJRXY5cDQ1TlF4QmFwRWRoamVLeW9ZR3loQ3FBcUhzZDRqZkhzRFpHajZFVl9uN3NaNWFlLVYwT2JkSjNrVXdpcERlWnVsR1VCMklNM19MNGtZb3c?oc=5",
+   "published": "2026-12-28T01:21:00+00:00",
+   "summary": "",
+   "section": "Other AI news",
+   "source": "Google News: AI launches"
+  },
+  {
+   "title": "Meesho Says 65% of Engineering Pods Are Now AI-Agent-Led - Emergent",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5VODJfWUc0LXJVaE5MOW5DaWlqODctUC1iWHhZcFpNbE5YQlRGZmtPN1V5T0hqXzJHMEZfRWI4QmZ0X0dFMjdGUWYzUkJyTnVoV1luRkdsYWxxMjhVOFgtRUlrcFJDLUtPUzNTRVN2LTlEUy14X3FZVHBrWEs?oc=5",
+   "published": "2026-12-28T07:41:40+00:00",
+   "summary": "",
+   "section": "Other AI news",
+   "source": "Google News: AI launches"
+  },
+  {
+   "title": "Candles Scandinavia To Launch AI-Supported Operating Model At German Unit HashtagYou - TradingView",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQaDB0ODBqemFrU0pOSVJsYkE4QTVuNk9POXFuMklQX1czMEtGbDl2Q1pYLVM0T2p3bjlOc0p4cnR6dVZQdkZqXzNDdnN0aXhaNV9vOElCS2ZoODVia1hLLW53d2ZRLVdPMUp6ajQxUU9MZ3diUnhuLUQzRjJteXoyLVVHLVBVVU5pWFZ3cXp0NzBYZTFjNlEzVFVfaTBJTFZGdzZDTEp2LUFTSWJsaG5sMHRJVjRWdzI5Nm5FdFc5d3lVYWVneGFhS3k0eGpSUnpRY2xZbTV2QXRHNXhLaUJSV0VtOVZJMWNvdmc?oc=5",
+   "published": "2026-12-28T11:05:57+00:00",
+   "summary": "",
+   "section": "Other AI news",
+   "source": "Google News: AI launches"
+  },
+  {
+   "title": "Elon Musk’s SpaceX Now Tipped To Launch Grok 4.8 On December 29 With An Artificial Analysis Score Of 60, Crushing Gemini 4 Neon and Claude Sonnet 5.6 After 1.8T Looped Architecture Pivot [Updated] -…",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaW02NUQzcTVqQmZHLWR2Z3FpNWtlUFVqM0I1YmtvM1ZuWkJXOWxjVnZRN08yZlVMak9naWU1X1VGeG91T2ZCam5Nb0w2UXdURy03VmkzeWN3QVJId0EwU3Z2My11UXUtMTg1eVNpaUdoaHFEM05ZdTlwbVJTZ0wxUmFn0gGHAUFVX3lxTFB3WVpmWmdMWTdZcHVHUXdyb1FvR1ZKY3JQM2RmYVlzWHo3dnFCV1NFbGZRQkQyNG4yNnZkUjVrSjctUllGQzVNRDFfSU1OTGh1TUJ5Q05SM3BRVFk5eUhPM1E1allqTHo2eXVOUTBBRW5pZ2t5bEwyVnM4Tk5MMndGUURaUENBOA?oc=5",
+   "published": "2026-12-28T11:46:54+00:00",
+   "summary": "",
+   "section": "Other AI news",
+   "source": "Google News: AI launches"
+  },
+  {
+   "title": "France’s Mistral launches AI model it says outperforms some Chinese rivals - DD News",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWk9QdXdKVmFKdWtkd1U0cVFHTFhMYm9JbHktU0s3LWhfbWI0X1hteGhLaWhubnNSeXlMVTZRMXFSWTRvMlZwbEcyZHFQTTFYUUhIS3R2TldBZE5RS3FKMTQ3OGtFbS1Ja3pwWWRQZHdpbk9tYTctYU1zT3IwWDhOUlZ4anhVNlFQTGpmUndrMUQ2eGlXd3FYOXRXX3g3cUQx?oc=5",
+   "published": "2026-12-28T13:13:55+00:00",
+   "summary": "",
+   "section": "Other AI news",
+   "source": "Google News: AI launches"
+  },
+  {
+   "title": "Google Just Pulled off a Surprising AI Comeback. Here's How. - Moomoo",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeWhsT3F3bEwyajl4WklDaEFzOG1lNlV1a25WSFN1dG9QUkhwaWtyNGY0UVlxLXZCN1lhczBIWDAtVXc2QldTY0hmWWZaZW5STnFCeHczOW02MzRmd3A4a3kyNnhqNXJ4V2JrbzRCdTYwUEN1bDdZc1FqaFlHemswenFNelBJR3RNd2YwZUJkTE80cTV0eWczNGE5WlVMZnc?oc=5",
+   "published": "2026-12-28T13:18:25+00:00",
+   "summary": "",
+   "section": "Other AI news",
+   "source": "Google News: AI launches"
+  },
+  {
+   "title": "Moore Threads Plans to Launch MTTS6000 and Other AI Products - TradingView",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWUJnVExxTjV5aGdkWHpwanlHdjBabmJsUUV2S3ZzWnZiS0xWb3lpd1BuNUpXVWlMTTVLbTd0MXR6UHhUaHZPcWpEZ3RUNEUyc2hIUzNFdC1LRnd0NHN6ZGE3TEhnWHg4Zm4xMTVCUmhtVFVPVUE4ZXZqWEtVM3pUT2NBMEhGanpNR3NFVlJicVRhak05YVVfUGkwTzNoU2x5Zi03RTFuQTB4STZLM2lBWjlVSzdXNEFjU1BxV3A0bUE?oc=5",
+   "published": "2026-12-28T13:26:31+00:00",
+   "summary": "",
+   "section": "Other AI news",
+   "source": "Google News: AI launches"
+  },
+  {
+   "title": "ACROBiosystems and bioSeedin Jointly Launch the \"Design to Deal\" Global AI Protein Drug Design Challenge - PR Newswire",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNbTNBNkpSWU14V1R4ZElRVDhtQ3czZ091YU1uVTZoTjZxYmFBRS11M293QkVkRGRjb1Q5NkFCMTI0elAyLW0wbDBuMEdHYWNWa3NJOGtqY0sxVWhoRkVTRTZlWnpWc0pHMUZYNkZza1dvYjcyYWZra1Zxb18wSVducXFDVFhkbjhmdWkyYW9SNzloQXRUTWNVN3VKakUtM2lGU3JJSVNIby14YlZRWHF2QzA4MnRRTWY4NXBOOW9JV2dpZmRSUHhPM3ZSdmZMR0Q2eDJ0WFNxOEZ5aWRXTHZ4VGhlOG51WVlGWGV5bm9zdw?oc=5",
+   "published": "2026-12-28T18:05:00+00:00",
+   "summary": "",
+   "section": "Other AI news",
+   "source": "Google News: AI launches"
+  },
+  {
+   "title": "Moore Threads Plans to Launch Four New GPUs, in Talks with Key Customers on Order Demand - WEEX",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPbTRnalMwV2tFSmRmZVFWZW1DX29xaHh4NTZWeUNSckdZNnE4SDFFR25kVER1MTh1ZkdKaFhQWGQwdE5sMHNCQUw3VFJMZVJOSHdnMVZFY0pDdDJJY28yenB0cng4bVMxZmtENFJocVQyZlcybEZhcDBRT3BJUTZyR2ItcGo3UC0zcnhOaGhURmpjSG5zVXFDTFlEWEUzRS01N3hxaVZUQXhqYmV4aHBmQW5ZTkYyVFpJb3VDMWxnTjRNXzJ3VUZ6eG1OaHBXTURveUtkWXlQcVc3XzhTbGc?oc=5",
+   "published": "2026-12-28T23:05:25+00:00",
+   "summary": "",
+   "section": "Other AI news",
+   "source": "Google News: AI launches"
+  },
+  {
+   "title": "AI giants lowered safety standards in rush to launch new products, researchers say - 联合早报",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdTRXc05SN0pNLUdHRUhEOXNwc1FfQ2dSMTNTU2F6OUZ5d2NnTVRUT1BWa1dBUzBhaTV3UzlpdS1vaHM0OEpPSkFRZkhPQl9raGF4MVB6RWFBM2lTQmJGbVRMclUyTGlOcmpTblVuWmhaaTdPQzZYZzQta245T0tGSHMxalpXZjBGbzVsa3JkRGpuVy1xTVQxQ01vMTAzRXJQNHN2aXFKa05mRDltajBWb210RnU2Zw?oc=5",
+   "published": "2026-12-29T01:11:59+00:00",
+   "summary": "",
+   "section": "Other AI news",
+   "source": "Google News: AI launches"
+  },
+  {
+   "title": "Nvidia to launch 2T-parameter Nemotron model in 2027 - digitimes",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOYUk1emYyakNnTVZDVERBOXhRMGw1N2RLQUYtalQyWDNIUXFOV2JSdTVYcTBpckFXamxlMlVlRVQ2OW13RlJJYmd0aGRnNUx2d0lseGtUQnE3eE9NcVUzMVdkUzBUbEI4N1FsancxT1ZSUDJjU1k5bmxSVWlQRjNSQXZXaUozc09sbUE?oc=5",
+   "published": "2026-12-29T06:32:36+00:00",
+   "summary": "",
+   "section": "Other AI news",
+   "source": "Google News: AI launches"
+  },
+  {
+   "title": "Nvidia's 2-Trillion-Parameter Flagship AI Model Revealed, Set to Launch Later in 2027, Targeting Vera Rubin Platform - BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE92NkhDZWluVEw0X0FQUTJycExGVk5YcTdHUHdCcmx5OW5nSkJaSjlHX0dod1hsQ1k0OWdCdC1ZVHlpTWxpVGpnZG5KbWNhRHhZdzFzcDl6em9WTENzSTdaM0RhRUx1WWx5M0RuQm44bV9HcmRxbEE?oc=5",
+   "published": "2026-12-29T08:04:30+00:00",
+   "summary": "",
+   "section": "Other AI news",
+   "source": "Google News: AI launches"
+  },
+  {
+   "title": "Higgsfield MAGI-2 Release and MAGI-2.5 Launch - remio",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWXFxUXhfZUJrMGRzTGNNUS1uQm8zQnF6ZVMwQUlScWNsVk4xZ3JWVkpzeUVKZDJzdFRVbWdzZk4wNTQ3eXFSbjdVWnFVTGs5d1Q0a2lTRHpPbENrcGMxMFlZZXg5Mld5Mkt6NllEdXJDNUJYU1A4YTRkMzBZdGhRUQ?oc=5",
+   "published": "2026-12-29T08:26:37+00:00",
+   "summary": "",
+   "section": "Other AI news",
+   "source": "Google News: AI launches"
+  },
+  {
+   "title": "SDAIA Partners with 11 Saudi Ministries to Launch Training Programs for Workplace Productivity Through AI - ASHARQ AL-AWSAT English",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSFpIT3EyOURDNkdIYTJ0UXJvX3lBRjFuT2lVRXRXdjFGSlNNSmdmdm0wck9iU3hkamNVTEpmT1ZqQkR5VzlQX3ktS1FMeHBQc3RkVmxpQzl2eTNseU5oNjYxTXRKQUVsVUcxcmlOdllfX1VSQUl3SmhoUmdqakVvVGlUNUl0ajdwdmVsQ0gwMV9KV2tXLXdYMGlLWTcyem0zTXJPWGhZN2x5bWh5X3pVd3pfX1RFdw?oc=5",
+   "published": "2026-12-29T08:33:57+00:00",
+   "summary": "",
+   "section": "Other AI news",
+   "source": "Google News: AI launches"
+  },
+  {
+   "title": "Former OpenAI, Anthropic researchers allege AI safety lapses in race to launch products - ET Enterprise AI",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPdzNlOGF0Mm5QZHM2dVJFUktDUzM4S0NrOUQzanNHVE1DVWVudDdHc1JHNi1YUzRkSDczUjB4OHNya0c1WTR3dTZVa0QyN051bWtyOTFDMnd4ZTNPRTRLS1ZMWWRUZDlZbzVPQU12MkZXclM4UW5QSTVQcWxKd1BkT01LQlNZNkZBWFRIZXlpSDY1UVR3by1IZDhkcWRBNGo1UUZURDJDZTB2MjYyZ253N2U3VzVUVzVHSklabU9sVG15QmhVVkRoTGQzb183QnBScWxlbklRdlZDMUx5U0ZxZUJyc3dmd19FRU1xNDNDQURiQdIB9wFBVV95cUxORVJ3bF9Ib3phMEI2b0xSWXBTT0FoR2ZaWXVOZWxxQVRuT3BiWjMtMWM1RF9VUnk0TzdXcUFqX2JIMkdQYTJKQzl1Y01INGVRalRRWE54TEVyb2tuMU1CRnkxY3drSk5KbDhtNzNIdDFlbUo0QmJFZzlaYkkzS0d3a1pIdEVPRFAtbTRyWFJNSGJJY20yeFlGek4zd2MtUjV4RWdvMkhMX1dqN0dqQUNzZlRVMkZ5ZWJkZVBpbkVjQ3NiZ1RhMmsyQ1VLZ3h6ejVNZTh2RGdvVFlYZjFUQmkzU3lOSjdzV3BQc0dHQjF0bDdoakF3MUNv?oc=5",
+   "published": "2026-12-29T08:50:27+00:00",
+   "summary": "",
+   "section": "Other AI news",
+   "source": "Google News: AI launches"
+  },
+  {
+   "title": "Zenspark Joins Microsoft Agent 365 Launch Partner Program, Takes Aim at $250 Million Enterprise AI Market - BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1NRW9BeTVrWG54RGlnV0FQRVdyZjZhcFJkOWFBWC1MZ1JCU0o0V2w1ZkVHYVEwZ1JYNllDOGt2bGxpYmJqdVBoYi04TDFuZXlnbVpHb2loNGo3M3lNWENvX2hCS2tlQ2dVNXA5clFKVmZQR0dEbFE?oc=5",
+   "published": "2026-12-29T10:05:00+00:00",
+   "summary": "",
+   "section": "Other AI news",
+   "source": "Google News: AI launches"
+  },
+  {
+   "title": "CUHK and spin-off GenieBiome launch YAGI™, an AI-powered engine for gut microbiome research The platform combines millions of gene sequences with artificial intelligence to turn gut microbiome…",
+   "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxOQWlCWXVPMGZTNGl5UUZXZ2JxV282Ul9jTTVtM0JvRUE3SFZYVE9NVjB0ZG1vZ212UzVnQW9uTlptdVdKN1RwRHJ4Szc3Z0h4eXdKNzNBSWp0N2lLby1oakVFbUhFM2xjSldUeDVfcGtfNGVLamU5MGhQY2tIRUdCaXpmQ3g5VlBUSWc5ZjlyM19JaGFEMGJnaWRJS3Y0YmhYaE11YTlXMVh5UzNHU2o3cjR6ZzFzVGtvMTdnZy1XVFRSanYxb0dGNlZrMjhDUkFFVnVmV1k1bm5EQWd5UUliVDM2dTRZSG1jV0lMRWV4M1RzbUFoQTZxb19yN1NjbDVpYXUwTFhYVnlIemtVcXRER3NOd1Y3NVo5VUFobWM2SkJsdUgzVDR6bVAtSVk0bjQ4S2NDOTdjZjZ0cnRCcG9sTV9CQms0UlJzTklkRw?oc=5",
+   "published": "2026-12-29T11:12:00+00:00",
+   "summary": "",
+   "section": "Other AI news",
+   "source": "Google News: AI launches"
+  },
+  {
+   "title": "[Gen-AI Analysis] Volkswagen names upcoming entry-level EV ID. Up, launch planned for 2027 - Automotive Industry Portal MarkLines",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5jWjVNT1MweEdDZXJiX01aLTNrcTh0YzZvdE1lM3lMTVZXLXo3bVZKdEtBTWpwZVk5TkV5VHRSczc4ck1QMkpaNnFWUGpXeWN4OXc?oc=5",
+   "published": "2026-12-29T11:24:00+00:00",
+   "summary": "",
+   "section": "Other AI news",
+   "source": "Google News: AI launches"
+  },
+  {
+   "title": "DeepSeek may be preparing a new model launch, AI watcher Andrew Curran says - Crypto Briefing",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBZb2Z6a3hDcGZtSUdmNnVId1hINWRHektTeFVHX3Y2SkMybms3LWp2ZDA2RVNqX1dNRXJyRXl3R0dCR0Z6WkZyXzFGcWNnQS1fMExkSVQ5eVhLRVJlaU5iNnZKYjZ1SnBvNV9PeDR2ZGI?oc=5",
+   "published": "2026-12-29T16:38:26+00:00",
+   "summary": "",
+   "section": "Other AI news",
+   "source": "Google News: AI launches"
+  }
+ ],
+ "talk_picks": [
+  {
+   "title": "Ai copilots tech architecture highest roi use",
+   "url": "https://www.youtube.com/watch?v=QRWdapxMdSY",
+   "page": "https://ai.engineer/talks/QRWdapxMdSY-ai-copilots-tech-architecture-highest-roi-use"
+  },
+  {
+   "title": "Ai system design from idea production",
+   "url": "https://www.youtube.com/watch?v=T0HhO4YtTfE",
+   "page": "https://ai.engineer/talks/T0HhO4YtTfE-ai-system-design-from-idea-production"
+  },
+  {
+   "title": "Alphalab autonomous multi agent research across",
+   "url": "https://www.youtube.com/watch?v=kiqubc5b5Yo",
+   "page": "https://ai.engineer/talks/kiqubc5b5Yo-alphalab-autonomous-multi-agent-research-across"
+  },
+  {
+   "title": "Always on agents run production without on",
+   "url": "https://www.youtube.com/watch?v=vSx5IULvBns",
+   "page": "https://ai.engineer/talks/vSx5IULvBns-always-on-agents-run-production-without-on"
+  },
+  {
+   "title": "Architecting agent memory principles patterns best",
+   "url": "https://www.youtube.com/watch?v=W2HVdB4Jbjs",
+   "page": "https://ai.engineer/talks/W2HVdB4Jbjs-architecting-agent-memory-principles-patterns-best"
+  }
+ ],
+ "errors": {
+  "AI Engineer (YouTube)": "fetch failed for https://www.youtube.com/feeds/videos.xml?channel_id=UCLKPca3kwwd-B59HNr-_lvA: HTTP Error 503: Service Unavailable",
+  "AI Jason (YouTube)": "fetch failed for https://www.youtube.com/feeds/videos.xml?channel_id=UCrXSVX9a1mj8l0CMLwKgMVw: HTTP Error 503: Service Unavailable",
+  "Anthropic (YouTube)": "fetch failed for https://www.youtube.com/feeds/videos.xml?channel_id=UCrDwWp7EBBv4NwvScIpBDOA: HTTP Error 503: Service Unavailable",
+  "IndyDevDan (YouTube)": "fetch failed for https://www.youtube.com/feeds/videos.xml?channel_id=UC_x36zCEGilGpB1m-V4gmjg: HTTP Error 503: Service Unavailable",
+  "LangChain (YouTube)": "fetch failed for https://www.youtube.com/feeds/videos.xml?channel_id=UCC-lyoTfSrcJzA1ab3APAgw: HTTP Error 503: Service Unavailable",
+  "Microsoft Developer (YouTube)": "fetch failed for https://www.youtube.com/feeds/videos.xml?channel_id=UCsMica-v34Irf9KVTh6xx-g: HTTP Error 503: Service Unavailable",
+  "Nate Herk (YouTube)": "fetch failed for https://www.youtube.com/feeds/videos.xml?channel_id=UC2ojq-nuP8ceeHqiroeKhBA: HTTP Error 503: Service Unavailable",
+  "Perplexity Blog": "fetch failed for https://www.perplexity.ai/hub/blog: HTTP Error 403: Forbidden"
+ }
+}
